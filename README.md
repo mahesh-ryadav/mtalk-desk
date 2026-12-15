@@ -59,6 +59,13 @@ MTALK Desk follows a separate frontend and backend architecture within a single 
 
 Under active development.
 
+## Development Workflow
+
+- Feature development happens in dedicated branches.
+- Changes are reviewed through GitHub Pull Requests.
+- Approved features are integrated into the develop branch.
+- Production-ready releases are maintained in main.
+
 ## License
 
 To be determined.
